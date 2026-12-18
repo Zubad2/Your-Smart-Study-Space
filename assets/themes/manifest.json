@@ -1,0 +1,57 @@
+{
+  "imageLicense": {
+    "name": "Pexels License",
+    "url": "https://www.pexels.com/license/",
+    "terms": "Free to use; attribution is not required. Credits are included as a courtesy."
+  },
+  "themes": [
+    {
+      "id": "lofi",
+      "file": "lofi-study.jpg",
+      "creator": "Helena Lopes",
+      "source": "https://www.pexels.com/photo/young-female-graphic-designer-using-tablet-on-couch-with-cute-cat-5921738/",
+      "license": "Pexels License"
+    },
+    {
+      "id": "cyberpunk",
+      "file": "cyberpunk-neon.jpg",
+      "creator": "Elina Volkova",
+      "source": "https://www.pexels.com/photo/dark-empty-alley-at-night-26732100/",
+      "license": "Pexels License"
+    },
+    {
+      "id": "calm-rain",
+      "file": "calm-rain.jpg",
+      "creator": "Masood Aslami",
+      "source": "https://www.pexels.com/photo/city-street-through-a-wet-fogged-car-side-window-18865287/",
+      "license": "Pexels License"
+    },
+    {
+      "id": "early-tech",
+      "file": "early-tech.jpg",
+      "creator": "Derek Xing",
+      "source": "https://www.pexels.com/photo/vintage-apple-computers-display-in-tokyo-29871288/",
+      "license": "Pexels License"
+    },
+    {
+      "id": "frutiger-aero",
+      "file": "frutiger-coast.jpg",
+      "creator": "Adrien Olichon",
+      "source": "https://www.pexels.com/photo/aerial-view-of-a-seascape-and-green-forest-on-the-coast-9287951/",
+      "license": "Pexels License"
+    },
+    {
+      "id": "soft-winds",
+      "file": "soft-winds.jpg",
+      "creator": "Brunxs",
+      "source": "https://www.pexels.com/photo/fluffy-spikes-of-grass-in-meadow-18408918/",
+      "license": "Pexels License"
+    }
+  ],
+  "icons": {
+    "library": "Lucide",
+    "source": "https://github.com/lucide-icons/lucide",
+    "licenseFile": "../lucide-LICENSE.txt",
+    "license": "ISC; Feather-derived icons retain the MIT notice included with Lucide."
+  }
+}
